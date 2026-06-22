@@ -1,0 +1,6 @@
+@SOMS_APIServer_HostAddress = http://localhost:5124
+
+GET {{SOMS_APIServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
